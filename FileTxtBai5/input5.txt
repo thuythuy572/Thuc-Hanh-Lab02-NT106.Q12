@@ -1,0 +1,8 @@
+Thanh Thủy
+500
+Main Hall Vip;100;99
+
+Phan Thanh Thủy
+900000
+Vip Pro Main Hall;100;99
+

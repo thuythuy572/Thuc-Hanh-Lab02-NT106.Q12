@@ -1,0 +1,29 @@
+[
+  {
+    "FullName": "Nguyễn Phan Thanh Thủy",
+    "MSSV": 23521558,
+    "Phone": "0935347263",
+    "Course1": 9.0,
+    "Course2": 9.5,
+    "Course3": 10.0,
+    "Average": 9.5
+  },
+  {
+    "FullName": "Nguyễn Văn A",
+    "MSSV": 23520000,
+    "Phone": "0123456789",
+    "Course1": 5.0,
+    "Course2": 5.5,
+    "Course3": 0.0,
+    "Average": 3.5
+  },
+  {
+    "FullName": "Nguyễn Văn B",
+    "MSSV": 23520001,
+    "Phone": "0123456092",
+    "Course1": 6.0,
+    "Course2": 6.5,
+    "Course3": 7.0,
+    "Average": 6.5
+  }
+]
